@@ -1,0 +1,74 @@
+{
+  "id": "6b2069f062b53d37b74f648c",
+  "transactionId": "1797286384710_44edd257-f6fb-4e1a-a566-c7b9928867b6",
+  "orderId": "6b2069f062b53d37b74f648b",
+  "payload": {
+    "id": "6b2069f062b53d37b74f648b",
+    "products": [
+      {
+        "product": {
+          "code": "MUSIC",
+          "unitValue": 50
+        },
+        "quantity": 100
+      }
+    ],
+    "createdAt": "2026-12-14T22:13:04.71",
+    "transactionalId": "1797286384710_44edd257-f6fb-4e1a-a566-c7b9928867b6",
+    "totalAmount": 5000.0,
+    "totalItems": 100
+  },
+  "source": "ORCHESTRATOR",
+  "status": "FAIL",
+  "eventHistory": [
+    {
+      "source": "ORCHESTRATOR",
+      "status": "SUCCESS",
+      "message": "Saga started",
+      "createdAt": "2026-12-14T22:13:04.733"
+    },
+    {
+      "source": "PRODUCT_VALIDATION_SERVICE",
+      "status": "SUCCESS",
+      "message": "Products are validated successfuly!",
+      "createdAt": "2026-12-14T22:13:04.764"
+    },
+    {
+      "source": "PAYMENT_SERVICE",
+      "status": "SUCCESS",
+      "message": "Payment realized successfully!",
+      "createdAt": "2026-12-14T22:13:04.812"
+    },
+    {
+      "source": "INVENTORY_SERVICE",
+      "status": "ROLLBACK_PENDING",
+      "message": "Fail to update inventory:Product is out of stock!",
+      "createdAt": "2026-12-14T22:13:04.855"
+    },
+    {
+      "source": "INVENTORY_SERVICE",
+      "status": "FAIL",
+      "message": "Rollback executed for inventory!",
+      "createdAt": "2026-12-14T22:13:04.914"
+    },
+    {
+      "source": "PAYMENT_SERVICE",
+      "status": "FAIL",
+      "message": "Rollback executed for payment!",
+      "createdAt": "2026-12-14T22:13:04.958"
+    },
+    {
+      "source": "PRODUCT_VALIDATION_SERVICE",
+      "status": "FAIL",
+      "message": "Rollback executed on product validation!",
+      "createdAt": "2026-12-14T22:13:05.011"
+    },
+    {
+      "source": "ORCHESTRATOR",
+      "status": "FAIL",
+      "message": "Saga finished with errors",
+      "createdAt": "2026-12-14T22:13:05.033"
+    }
+  ],
+  "createdAt": "2026-12-14T22:13:05.05"
+}

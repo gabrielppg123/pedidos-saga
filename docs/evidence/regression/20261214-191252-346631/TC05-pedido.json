@@ -1,0 +1,16 @@
+{
+  "id": "6b2069f062b53d37b74f648b",
+  "products": [
+    {
+      "product": {
+        "code": "MUSIC",
+        "unitValue": 50
+      },
+      "quantity": 100
+    }
+  ],
+  "createdAt": "2026-12-14T22:13:04.710783781",
+  "transactionalId": "1797286384710_44edd257-f6fb-4e1a-a566-c7b9928867b6",
+  "totalAmount": null,
+  "totalItems": 0
+}

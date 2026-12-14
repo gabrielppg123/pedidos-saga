@@ -1,0 +1,11 @@
+{
+  "products": [
+    {
+      "product": {
+        "code": "PRODUTO_INEXISTENTE",
+        "unitValue": 50
+      },
+      "quantity": 1
+    }
+  ]
+}

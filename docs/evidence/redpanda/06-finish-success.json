@@ -1,0 +1,73 @@
+[
+    {
+        "partitionID": 0,
+        "offset": 2,
+        "timestamp": 1797280811106,
+        "compression": "uncompressed",
+        "isTransactional": false,
+        "headers": [],
+        "key": {
+            "payload": "",
+            "encoding": "null",
+            "isPayloadNull": true,
+            "schemaId": 0,
+            "size": 0
+        },
+        "value": {
+            "payload": {
+                "id": "6b2054208cfb0909d7bbdb91",
+                "transactionId": "1797280799870_7041851c-0f47-4357-966c-b160bcf50434",
+                "orderId": "6b2054208cfb0909d7bbdb90",
+                "payload": {
+                    "id": "6b2054208cfb0909d7bbdb90",
+                    "products": [
+                        {
+                            "product": {
+                                "code": "MUSIC",
+                                "unitValue": 50
+                            },
+                            "quantity": 1
+                        }
+                    ],
+                    "createdAt": "2026-12-14T20:39:59.870767569",
+                    "transactionalId": "1797280799870_7041851c-0f47-4357-966c-b160bcf50434",
+                    "totalAmount": 50,
+                    "totalItems": 1
+                },
+                "source": "INVENTORY_SERVICE",
+                "status": "SUCCESS",
+                "eventHistory": [
+                    {
+                        "source": "ORCHESTRATOR",
+                        "status": "SUCCESS",
+                        "message": "Saga started",
+                        "createdAt": "2026-12-14T20:40:01.342675089"
+                    },
+                    {
+                        "source": "PRODUCT_VALIDATION_SERVICE",
+                        "status": "SUCCESS",
+                        "message": "Products are validated successfuly!",
+                        "createdAt": "2026-12-14T20:40:04.615027526"
+                    },
+                    {
+                        "source": "PAYMENT_SERVICE",
+                        "status": "SUCCESS",
+                        "message": "Payment realized successfully!",
+                        "createdAt": "2026-12-14T20:40:08.966532889"
+                    },
+                    {
+                        "source": "INVENTORY_SERVICE",
+                        "status": "SUCCESS",
+                        "message": "Inventory updated successfully!",
+                        "createdAt": "2026-12-14T20:40:10.883334917"
+                    }
+                ],
+                "createdAt": "2026-12-14T20:40:00.592113446"
+            },
+            "encoding": "json",
+            "isPayloadNull": false,
+            "schemaId": 0,
+            "size": 1047
+        }
+    }
+]

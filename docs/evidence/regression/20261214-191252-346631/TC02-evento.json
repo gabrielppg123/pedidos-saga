@@ -1,0 +1,63 @@
+{
+  "id": "6b2069ed62b53d37b74f6486",
+  "transactionId": "1797286381044_337668b8-5060-4d91-8e74-d55ca824c4b9",
+  "orderId": "6b2069ed62b53d37b74f6485",
+  "payload": {
+    "id": "6b2069ed62b53d37b74f6485",
+    "products": [
+      {
+        "product": {
+          "code": "MUSIC",
+          "unitValue": 50
+        },
+        "quantity": 1
+      },
+      {
+        "product": {
+          "code": "COMIC_BOOKS",
+          "unitValue": 30
+        },
+        "quantity": 1
+      }
+    ],
+    "createdAt": "2026-12-14T22:13:01.044",
+    "transactionalId": "1797286381044_337668b8-5060-4d91-8e74-d55ca824c4b9",
+    "totalAmount": 80,
+    "totalItems": 2
+  },
+  "source": "ORCHESTRATOR",
+  "status": "SUCCESS",
+  "eventHistory": [
+    {
+      "source": "ORCHESTRATOR",
+      "status": "SUCCESS",
+      "message": "Saga started",
+      "createdAt": "2026-12-14T22:13:01.091"
+    },
+    {
+      "source": "PRODUCT_VALIDATION_SERVICE",
+      "status": "SUCCESS",
+      "message": "Products are validated successfuly!",
+      "createdAt": "2026-12-14T22:13:01.167"
+    },
+    {
+      "source": "PAYMENT_SERVICE",
+      "status": "SUCCESS",
+      "message": "Payment realized successfully!",
+      "createdAt": "2026-12-14T22:13:01.226"
+    },
+    {
+      "source": "INVENTORY_SERVICE",
+      "status": "SUCCESS",
+      "message": "Inventory updated successfully!",
+      "createdAt": "2026-12-14T22:13:01.331"
+    },
+    {
+      "source": "ORCHESTRATOR",
+      "status": "SUCCESS",
+      "message": "Saga finished successfully",
+      "createdAt": "2026-12-14T22:13:01.362"
+    }
+  ],
+  "createdAt": "2026-12-14T22:13:01.376"
+}

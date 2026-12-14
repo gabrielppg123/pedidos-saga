@@ -1,0 +1,2 @@
+SELECT setval(pg_get_serial_sequence('public.product','id'), GREATEST(MAX(id), COALESCE(pg_sequence_last_value(pg_get_serial_sequence('public.product','id')::regclass), 1)), true) FROM public.product HAVING COUNT(*) > 0;
+INSERT INTO public.product (code) SELECT v.code FROM (VALUES ('COMIC_BOOKS'),('BOOKS'),('MOVIES'),('MUSIC')) AS v(code) WHERE NOT EXISTS (SELECT 1 FROM public.product p WHERE p.code = v.code);

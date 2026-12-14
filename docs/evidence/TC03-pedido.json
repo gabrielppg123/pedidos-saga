@@ -1,0 +1,16 @@
+﻿{
+    "id":  "6b2055278cfb0909d7bbdb94",
+    "products":  [
+                     {
+                         "product":  {
+                                         "code":  "PRODUTO_INEXISTENTE",
+                                         "unitValue":  50
+                                     },
+                         "quantity":  1
+                     }
+                 ],
+    "createdAt":  "2026-12-14T20:44:23.461939951",
+    "transactionalId":  "1797281063462_45be96b3-384c-4204-a7ce-1f349d8a8b82",
+    "totalAmount":  null,
+    "totalItems":  0
+}

@@ -1,0 +1,430 @@
+[
+  {
+    "id": "6b206de3c2c3ea58664b193b",
+    "transactionId": "1797287395475_cc40bd10-91d0-4580-9828-7ef4a8da72bf",
+    "orderId": "6b206de3c2c3ea58664b193a",
+    "payload": {
+      "id": "6b206de3c2c3ea58664b193a",
+      "products": [],
+      "createdAt": "2026-12-14T22:29:55.475",
+      "transactionalId": "1797287395475_cc40bd10-91d0-4580-9828-7ef4a8da72bf",
+      "totalAmount": null,
+      "totalItems": 0
+    },
+    "source": "ORCHESTRATOR",
+    "status": "FAIL",
+    "eventHistory": [
+      {
+        "source": "ORCHESTRATOR",
+        "status": "SUCCESS",
+        "message": "Saga started",
+        "createdAt": "2026-12-14T22:29:55.496"
+      },
+      {
+        "source": "PRODUCT_VALIDATION_SERVICE",
+        "status": "ROLLBACK_PENDING",
+        "message": "Fail to validate products:Product list is empty!",
+        "createdAt": "2026-12-14T22:29:55.556"
+      },
+      {
+        "source": "PRODUCT_VALIDATION_SERVICE",
+        "status": "FAIL",
+        "message": "Rollback executed on product validation!",
+        "createdAt": "2026-12-14T22:29:55.636"
+      },
+      {
+        "source": "ORCHESTRATOR",
+        "status": "FAIL",
+        "message": "Saga finished with errors",
+        "createdAt": "2026-12-14T22:29:55.711"
+      }
+    ],
+    "createdAt": "2026-12-14T22:29:55.767"
+  },
+  {
+    "id": "6b206de2c2c3ea58664b1939",
+    "transactionId": "1797287394001_2f4ef30f-3bf2-47e1-9d0e-d2c4f1802096",
+    "orderId": "6b206de2c2c3ea58664b1938",
+    "payload": {
+      "id": "6b206de2c2c3ea58664b1938",
+      "products": [
+        {
+          "product": {
+            "code": "MUSIC",
+            "unitValue": 50
+          },
+          "quantity": 1
+        },
+        {
+          "product": {
+            "code": "COMIC_BOOKS",
+            "unitValue": 30
+          },
+          "quantity": 100
+        }
+      ],
+      "createdAt": "2026-12-14T22:29:54.001",
+      "transactionalId": "1797287394001_2f4ef30f-3bf2-47e1-9d0e-d2c4f1802096",
+      "totalAmount": 3050.0,
+      "totalItems": 101
+    },
+    "source": "ORCHESTRATOR",
+    "status": "FAIL",
+    "eventHistory": [
+      {
+        "source": "ORCHESTRATOR",
+        "status": "SUCCESS",
+        "message": "Saga started",
+        "createdAt": "2026-12-14T22:29:54.029"
+      },
+      {
+        "source": "PRODUCT_VALIDATION_SERVICE",
+        "status": "SUCCESS",
+        "message": "Products are validated successfuly!",
+        "createdAt": "2026-12-14T22:29:54.068"
+      },
+      {
+        "source": "PAYMENT_SERVICE",
+        "status": "SUCCESS",
+        "message": "Payment realized successfully!",
+        "createdAt": "2026-12-14T22:29:54.118"
+      },
+      {
+        "source": "INVENTORY_SERVICE",
+        "status": "ROLLBACK_PENDING",
+        "message": "Fail to update inventory:Product is out of stock!",
+        "createdAt": "2026-12-14T22:29:54.197"
+      },
+      {
+        "source": "INVENTORY_SERVICE",
+        "status": "FAIL",
+        "message": "Rollback executed for inventory!",
+        "createdAt": "2026-12-14T22:29:54.289"
+      },
+      {
+        "source": "PAYMENT_SERVICE",
+        "status": "FAIL",
+        "message": "Rollback executed for payment!",
+        "createdAt": "2026-12-14T22:29:54.38"
+      },
+      {
+        "source": "PRODUCT_VALIDATION_SERVICE",
+        "status": "FAIL",
+        "message": "Rollback executed on product validation!",
+        "createdAt": "2026-12-14T22:29:54.471"
+      },
+      {
+        "source": "ORCHESTRATOR",
+        "status": "FAIL",
+        "message": "Saga finished with errors",
+        "createdAt": "2026-12-14T22:29:54.499"
+      }
+    ],
+    "createdAt": "2026-12-14T22:29:54.522"
+  },
+  {
+    "id": "6b206de0c2c3ea58664b1937",
+    "transactionId": "1797287392092_2b9f9f84-a09a-4de1-8b8e-726cace001f5",
+    "orderId": "6b206de0c2c3ea58664b1936",
+    "payload": {
+      "id": "6b206de0c2c3ea58664b1936",
+      "products": [
+        {
+          "product": {
+            "code": "MUSIC",
+            "unitValue": 50
+          },
+          "quantity": 100
+        }
+      ],
+      "createdAt": "2026-12-14T22:29:52.092",
+      "transactionalId": "1797287392092_2b9f9f84-a09a-4de1-8b8e-726cace001f5",
+      "totalAmount": 5000.0,
+      "totalItems": 100
+    },
+    "source": "ORCHESTRATOR",
+    "status": "FAIL",
+    "eventHistory": [
+      {
+        "source": "ORCHESTRATOR",
+        "status": "SUCCESS",
+        "message": "Saga started",
+        "createdAt": "2026-12-14T22:29:52.115"
+      },
+      {
+        "source": "PRODUCT_VALIDATION_SERVICE",
+        "status": "SUCCESS",
+        "message": "Products are validated successfuly!",
+        "createdAt": "2026-12-14T22:29:52.166"
+      },
+      {
+        "source": "PAYMENT_SERVICE",
+        "status": "SUCCESS",
+        "message": "Payment realized successfully!",
+        "createdAt": "2026-12-14T22:29:52.211"
+      },
+      {
+        "source": "INVENTORY_SERVICE",
+        "status": "ROLLBACK_PENDING",
+        "message": "Fail to update inventory:Product is out of stock!",
+        "createdAt": "2026-12-14T22:29:52.29"
+      },
+      {
+        "source": "INVENTORY_SERVICE",
+        "status": "FAIL",
+        "message": "Rollback executed for inventory!",
+        "createdAt": "2026-12-14T22:29:52.455"
+      },
+      {
+        "source": "PAYMENT_SERVICE",
+        "status": "FAIL",
+        "message": "Rollback executed for payment!",
+        "createdAt": "2026-12-14T22:29:52.588"
+      },
+      {
+        "source": "PRODUCT_VALIDATION_SERVICE",
+        "status": "FAIL",
+        "message": "Rollback executed on product validation!",
+        "createdAt": "2026-12-14T22:29:52.687"
+      },
+      {
+        "source": "ORCHESTRATOR",
+        "status": "FAIL",
+        "message": "Saga finished with errors",
+        "createdAt": "2026-12-14T22:29:52.74"
+      }
+    ],
+    "createdAt": "2026-12-14T22:29:52.782"
+  },
+  {
+    "id": "6b206ddec2c3ea58664b1935",
+    "transactionId": "1797287390726_1d812fa2-c276-4bb1-ab83-095c70aa8d10",
+    "orderId": "6b206ddec2c3ea58664b1934",
+    "payload": {
+      "id": "6b206ddec2c3ea58664b1934",
+      "products": [
+        {
+          "product": {
+            "code": "MUSIC",
+            "unitValue": 0
+          },
+          "quantity": 1
+        }
+      ],
+      "createdAt": "2026-12-14T22:29:50.726",
+      "transactionalId": "1797287390726_1d812fa2-c276-4bb1-ab83-095c70aa8d10",
+      "totalAmount": 0.0,
+      "totalItems": 1
+    },
+    "source": "ORCHESTRATOR",
+    "status": "FAIL",
+    "eventHistory": [
+      {
+        "source": "ORCHESTRATOR",
+        "status": "SUCCESS",
+        "message": "Saga started",
+        "createdAt": "2026-12-14T22:29:50.768"
+      },
+      {
+        "source": "PRODUCT_VALIDATION_SERVICE",
+        "status": "SUCCESS",
+        "message": "Products are validated successfuly!",
+        "createdAt": "2026-12-14T22:29:50.812"
+      },
+      {
+        "source": "PAYMENT_SERVICE",
+        "status": "ROLLBACK_PENDING",
+        "message": "Fail to realize payment:The minimum amount available is 0.01",
+        "createdAt": "2026-12-14T22:29:50.908"
+      },
+      {
+        "source": "PAYMENT_SERVICE",
+        "status": "FAIL",
+        "message": "Rollback executed for payment!",
+        "createdAt": "2026-12-14T22:29:50.992"
+      },
+      {
+        "source": "PRODUCT_VALIDATION_SERVICE",
+        "status": "FAIL",
+        "message": "Rollback executed on product validation!",
+        "createdAt": "2026-12-14T22:29:51.106"
+      },
+      {
+        "source": "ORCHESTRATOR",
+        "status": "FAIL",
+        "message": "Saga finished with errors",
+        "createdAt": "2026-12-14T22:29:51.139"
+      }
+    ],
+    "createdAt": "2026-12-14T22:29:51.163"
+  },
+  {
+    "id": "6b206ddcc2c3ea58664b1933",
+    "transactionId": "1797287388570_c6091d9f-6e9c-48b2-aaa4-42fd29969c9d",
+    "orderId": "6b206ddcc2c3ea58664b1932",
+    "payload": {
+      "id": "6b206ddcc2c3ea58664b1932",
+      "products": [
+        {
+          "product": {
+            "code": "PRODUTO_INEXISTENTE",
+            "unitValue": 50
+          },
+          "quantity": 1
+        }
+      ],
+      "createdAt": "2026-12-14T22:29:48.57",
+      "transactionalId": "1797287388570_c6091d9f-6e9c-48b2-aaa4-42fd29969c9d",
+      "totalAmount": null,
+      "totalItems": 0
+    },
+    "source": "ORCHESTRATOR",
+    "status": "FAIL",
+    "eventHistory": [
+      {
+        "source": "ORCHESTRATOR",
+        "status": "SUCCESS",
+        "message": "Saga started",
+        "createdAt": "2026-12-14T22:29:48.64"
+      },
+      {
+        "source": "PRODUCT_VALIDATION_SERVICE",
+        "status": "ROLLBACK_PENDING",
+        "message": "Fail to validate products:Product does not exists in database!",
+        "createdAt": "2026-12-14T22:29:48.757"
+      },
+      {
+        "source": "PRODUCT_VALIDATION_SERVICE",
+        "status": "FAIL",
+        "message": "Rollback executed on product validation!",
+        "createdAt": "2026-12-14T22:29:49.138"
+      },
+      {
+        "source": "ORCHESTRATOR",
+        "status": "FAIL",
+        "message": "Saga finished with errors",
+        "createdAt": "2026-12-14T22:29:49.257"
+      }
+    ],
+    "createdAt": "2026-12-14T22:29:49.307"
+  },
+  {
+    "id": "6b206ddac2c3ea58664b1931",
+    "transactionId": "1797287386629_1ff940f9-03ed-4cff-89c7-2605978a55e8",
+    "orderId": "6b206ddac2c3ea58664b1930",
+    "payload": {
+      "id": "6b206ddac2c3ea58664b1930",
+      "products": [
+        {
+          "product": {
+            "code": "MUSIC",
+            "unitValue": 50
+          },
+          "quantity": 1
+        },
+        {
+          "product": {
+            "code": "COMIC_BOOKS",
+            "unitValue": 30
+          },
+          "quantity": 1
+        }
+      ],
+      "createdAt": "2026-12-14T22:29:46.629",
+      "transactionalId": "1797287386629_1ff940f9-03ed-4cff-89c7-2605978a55e8",
+      "totalAmount": 80,
+      "totalItems": 2
+    },
+    "source": "ORCHESTRATOR",
+    "status": "SUCCESS",
+    "eventHistory": [
+      {
+        "source": "ORCHESTRATOR",
+        "status": "SUCCESS",
+        "message": "Saga started",
+        "createdAt": "2026-12-14T22:29:46.716"
+      },
+      {
+        "source": "PRODUCT_VALIDATION_SERVICE",
+        "status": "SUCCESS",
+        "message": "Products are validated successfuly!",
+        "createdAt": "2026-12-14T22:29:46.97"
+      },
+      {
+        "source": "PAYMENT_SERVICE",
+        "status": "SUCCESS",
+        "message": "Payment realized successfully!",
+        "createdAt": "2026-12-14T22:29:47.104"
+      },
+      {
+        "source": "INVENTORY_SERVICE",
+        "status": "SUCCESS",
+        "message": "Inventory updated successfully!",
+        "createdAt": "2026-12-14T22:29:47.323"
+      },
+      {
+        "source": "ORCHESTRATOR",
+        "status": "SUCCESS",
+        "message": "Saga finished successfully",
+        "createdAt": "2026-12-14T22:29:47.501"
+      }
+    ],
+    "createdAt": "2026-12-14T22:29:47.546"
+  },
+  {
+    "id": "6b206dd0c2c3ea58664b192f",
+    "transactionId": "1797287376092_4640fec4-d0b3-47ba-9cdc-d7bfcf756e9d",
+    "orderId": "6b206dd0c2c3ea58664b192e",
+    "payload": {
+      "id": "6b206dd0c2c3ea58664b192e",
+      "products": [
+        {
+          "product": {
+            "code": "MUSIC",
+            "unitValue": 50
+          },
+          "quantity": 1
+        }
+      ],
+      "createdAt": "2026-12-14T22:29:36.092",
+      "transactionalId": "1797287376092_4640fec4-d0b3-47ba-9cdc-d7bfcf756e9d",
+      "totalAmount": 50,
+      "totalItems": 1
+    },
+    "source": "ORCHESTRATOR",
+    "status": "SUCCESS",
+    "eventHistory": [
+      {
+        "source": "ORCHESTRATOR",
+        "status": "SUCCESS",
+        "message": "Saga started",
+        "createdAt": "2026-12-14T22:29:38.419"
+      },
+      {
+        "source": "PRODUCT_VALIDATION_SERVICE",
+        "status": "SUCCESS",
+        "message": "Products are validated successfuly!",
+        "createdAt": "2026-12-14T22:29:39.8"
+      },
+      {
+        "source": "PAYMENT_SERVICE",
+        "status": "SUCCESS",
+        "message": "Payment realized successfully!",
+        "createdAt": "2026-12-14T22:29:41.628"
+      },
+      {
+        "source": "INVENTORY_SERVICE",
+        "status": "SUCCESS",
+        "message": "Inventory updated successfully!",
+        "createdAt": "2026-12-14T22:29:44.204"
+      },
+      {
+        "source": "ORCHESTRATOR",
+        "status": "SUCCESS",
+        "message": "Saga finished successfully",
+        "createdAt": "2026-12-14T22:29:44.837"
+      }
+    ],
+    "createdAt": "2026-12-14T22:29:44.909"
+  }
+]

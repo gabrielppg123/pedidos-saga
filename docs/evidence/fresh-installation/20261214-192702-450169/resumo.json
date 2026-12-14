@@ -1,0 +1,52 @@
+[
+  {
+    "test": "TC01",
+    "result": "PASS",
+    "sagaStatus": "SUCCESS",
+    "inventoryVerified": true
+  },
+  {
+    "test": "TC02",
+    "result": "PASS",
+    "sagaStatus": "SUCCESS",
+    "inventoryVerified": true
+  },
+  {
+    "test": "TC03",
+    "result": "PASS",
+    "sagaStatus": "FAIL",
+    "inventoryVerified": true
+  },
+  {
+    "test": "TC04",
+    "result": "PASS",
+    "sagaStatus": "FAIL",
+    "inventoryVerified": true
+  },
+  {
+    "test": "TC05",
+    "result": "PASS",
+    "sagaStatus": "FAIL",
+    "inventoryVerified": true
+  },
+  {
+    "test": "TC06",
+    "result": "PASS",
+    "sagaStatus": "FAIL",
+    "inventoryVerified": true
+  },
+  {
+    "test": "TC07",
+    "result": "PASS",
+    "sagaStatus": "FAIL",
+    "inventoryVerified": true
+  },
+  {
+    "test": "TC08",
+    "result": "PASS"
+  },
+  {
+    "test": "TC09",
+    "result": "PASS"
+  }
+]

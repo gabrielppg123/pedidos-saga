@@ -1,0 +1,81 @@
+{
+  "id": "6b206de2c2c3ea58664b1939",
+  "transactionId": "1797287394001_2f4ef30f-3bf2-47e1-9d0e-d2c4f1802096",
+  "orderId": "6b206de2c2c3ea58664b1938",
+  "payload": {
+    "id": "6b206de2c2c3ea58664b1938",
+    "products": [
+      {
+        "product": {
+          "code": "MUSIC",
+          "unitValue": 50
+        },
+        "quantity": 1
+      },
+      {
+        "product": {
+          "code": "COMIC_BOOKS",
+          "unitValue": 30
+        },
+        "quantity": 100
+      }
+    ],
+    "createdAt": "2026-12-14T22:29:54.001",
+    "transactionalId": "1797287394001_2f4ef30f-3bf2-47e1-9d0e-d2c4f1802096",
+    "totalAmount": 3050.0,
+    "totalItems": 101
+  },
+  "source": "ORCHESTRATOR",
+  "status": "FAIL",
+  "eventHistory": [
+    {
+      "source": "ORCHESTRATOR",
+      "status": "SUCCESS",
+      "message": "Saga started",
+      "createdAt": "2026-12-14T22:29:54.029"
+    },
+    {
+      "source": "PRODUCT_VALIDATION_SERVICE",
+      "status": "SUCCESS",
+      "message": "Products are validated successfuly!",
+      "createdAt": "2026-12-14T22:29:54.068"
+    },
+    {
+      "source": "PAYMENT_SERVICE",
+      "status": "SUCCESS",
+      "message": "Payment realized successfully!",
+      "createdAt": "2026-12-14T22:29:54.118"
+    },
+    {
+      "source": "INVENTORY_SERVICE",
+      "status": "ROLLBACK_PENDING",
+      "message": "Fail to update inventory:Product is out of stock!",
+      "createdAt": "2026-12-14T22:29:54.197"
+    },
+    {
+      "source": "INVENTORY_SERVICE",
+      "status": "FAIL",
+      "message": "Rollback executed for inventory!",
+      "createdAt": "2026-12-14T22:29:54.289"
+    },
+    {
+      "source": "PAYMENT_SERVICE",
+      "status": "FAIL",
+      "message": "Rollback executed for payment!",
+      "createdAt": "2026-12-14T22:29:54.38"
+    },
+    {
+      "source": "PRODUCT_VALIDATION_SERVICE",
+      "status": "FAIL",
+      "message": "Rollback executed on product validation!",
+      "createdAt": "2026-12-14T22:29:54.471"
+    },
+    {
+      "source": "ORCHESTRATOR",
+      "status": "FAIL",
+      "message": "Saga finished with errors",
+      "createdAt": "2026-12-14T22:29:54.499"
+    }
+  ],
+  "createdAt": "2026-12-14T22:29:54.522"
+}

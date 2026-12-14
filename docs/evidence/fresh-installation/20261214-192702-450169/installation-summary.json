@@ -1,0 +1,10 @@
+{
+  "result": "PASS",
+  "applications": 5,
+  "consumerAssignments": 11,
+  "functionalScenarios": 9,
+  "freshDatabases": true,
+  "isolatedCleanup": true,
+  "images": "previously built",
+  "setup": "original setup logic with isolated namespace"
+}

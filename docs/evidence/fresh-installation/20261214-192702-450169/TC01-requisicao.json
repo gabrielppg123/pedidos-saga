@@ -1,0 +1,11 @@
+{
+  "products": [
+    {
+      "product": {
+        "code": "MUSIC",
+        "unitValue": 50
+      },
+      "quantity": 1
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+﻿{
+    "id":  "6b2058188cfb0909d7bbdb9b",
+    "transactionId":  "1797281816797_906908ae-4a58-4f2e-8ede-fab3c2e92078",
+    "orderId":  "6b2058188cfb0909d7bbdb9a",
+    "payload":  {
+                    "id":  "6b2058188cfb0909d7bbdb9a",
+                    "products":  [
+                                     {
+                                         "product":  {
+                                                         "code":  "MUSIC",
+                                                         "unitValue":  50
+                                                     },
+                                         "quantity":  1
+                                     },
+                                     {
+                                         "product":  {
+                                                         "code":  "COMIC_BOOKS",
+                                                         "unitValue":  30
+                                                     },
+                                         "quantity":  100
+                                     }
+                                 ],
+                    "createdAt":  "2026-12-14T20:56:56.796",
+                    "transactionalId":  "1797281816797_906908ae-4a58-4f2e-8ede-fab3c2e92078",
+                    "totalAmount":  3050.00,
+                    "totalItems":  101
+                },
+    "source":  "ORCHESTRATOR",
+    "status":  "FAIL",
+    "eventHistory":  [
+                         {
+                             "source":  "ORCHESTRATOR",
+                             "status":  "SUCCESS",
+                             "message":  "Saga started",
+                             "createdAt":  "2026-12-14T20:56:56.84"
+                         },
+                         {
+                             "source":  "PRODUCT_VALIDATION_SERVICE",
+                             "status":  "SUCCESS",
+                             "message":  "Products are validated successfuly!",
+                             "createdAt":  "2026-12-14T20:56:56.884"
+                         },
+                         {
+                             "source":  "PAYMENT_SERVICE",
+                             "status":  "SUCCESS",
+                             "message":  "Payment realized successfully!",
+                             "createdAt":  "2026-12-14T20:56:56.956"
+                         },
+                         {
+                             "source":  "INVENTORY_SERVICE",
+                             "status":  "ROLLBACK_PENDING",
+                             "message":  "Fail to update inventory:Product is out of stock!",
+                             "createdAt":  "2026-12-14T20:56:57.075"
+                         },
+                         {
+                             "source":  "INVENTORY_SERVICE",
+                             "status":  "FAIL",
+                             "message":  "Rollback executed for inventory!",
+                             "createdAt":  "2026-12-14T20:56:57.144"
+                         },
+                         {
+                             "source":  "PAYMENT_SERVICE",
+                             "status":  "FAIL",
+                             "message":  "Rollback executed for payment!",
+                             "createdAt":  "2026-12-14T20:56:57.197"
+                         },
+                         {
+                             "source":  "PRODUCT_VALIDATION_SERVICE",
+                             "status":  "FAIL",
+                             "message":  "Rollback executed on product validation!",
+                             "createdAt":  "2026-12-14T20:56:57.287"
+                         },
+                         {
+                             "source":  "ORCHESTRATOR",
+                             "status":  "FAIL",
+                             "message":  "Saga finished with errors",
+                             "createdAt":  "2026-12-14T20:56:57.327"
+                         }
+                     ],
+    "createdAt":  "2026-12-14T20:56:57.393"
+}

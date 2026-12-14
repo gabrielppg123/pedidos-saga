@@ -1,0 +1,62 @@
+{
+  "id": "6b2069ef62b53d37b74f648a",
+  "transactionId": "1797286383490_f8ed3e6a-a74b-41d6-94d3-ef3aee7d642a",
+  "orderId": "6b2069ef62b53d37b74f6489",
+  "payload": {
+    "id": "6b2069ef62b53d37b74f6489",
+    "products": [
+      {
+        "product": {
+          "code": "MUSIC",
+          "unitValue": 0
+        },
+        "quantity": 1
+      }
+    ],
+    "createdAt": "2026-12-14T22:13:03.49",
+    "transactionalId": "1797286383490_f8ed3e6a-a74b-41d6-94d3-ef3aee7d642a",
+    "totalAmount": 0.0,
+    "totalItems": 1
+  },
+  "source": "ORCHESTRATOR",
+  "status": "FAIL",
+  "eventHistory": [
+    {
+      "source": "ORCHESTRATOR",
+      "status": "SUCCESS",
+      "message": "Saga started",
+      "createdAt": "2026-12-14T22:13:03.52"
+    },
+    {
+      "source": "PRODUCT_VALIDATION_SERVICE",
+      "status": "SUCCESS",
+      "message": "Products are validated successfuly!",
+      "createdAt": "2026-12-14T22:13:03.564"
+    },
+    {
+      "source": "PAYMENT_SERVICE",
+      "status": "ROLLBACK_PENDING",
+      "message": "Fail to realize payment:The minimum amount available is 0.01",
+      "createdAt": "2026-12-14T22:13:03.616"
+    },
+    {
+      "source": "PAYMENT_SERVICE",
+      "status": "FAIL",
+      "message": "Rollback executed for payment!",
+      "createdAt": "2026-12-14T22:13:03.658"
+    },
+    {
+      "source": "PRODUCT_VALIDATION_SERVICE",
+      "status": "FAIL",
+      "message": "Rollback executed on product validation!",
+      "createdAt": "2026-12-14T22:13:03.749"
+    },
+    {
+      "source": "ORCHESTRATOR",
+      "status": "FAIL",
+      "message": "Saga finished with errors",
+      "createdAt": "2026-12-14T22:13:03.771"
+    }
+  ],
+  "createdAt": "2026-12-14T22:13:03.789"
+}

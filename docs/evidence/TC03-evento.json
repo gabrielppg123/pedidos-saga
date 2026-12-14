@@ -1,0 +1,50 @@
+﻿{
+    "id":  "6b2055278cfb0909d7bbdb95",
+    "transactionId":  "1797281063462_45be96b3-384c-4204-a7ce-1f349d8a8b82",
+    "orderId":  "6b2055278cfb0909d7bbdb94",
+    "payload":  {
+                    "id":  "6b2055278cfb0909d7bbdb94",
+                    "products":  [
+                                     {
+                                         "product":  {
+                                                         "code":  "PRODUTO_INEXISTENTE",
+                                                         "unitValue":  50
+                                                     },
+                                         "quantity":  1
+                                     }
+                                 ],
+                    "createdAt":  "2026-12-14T20:44:23.461",
+                    "transactionalId":  "1797281063462_45be96b3-384c-4204-a7ce-1f349d8a8b82",
+                    "totalAmount":  null,
+                    "totalItems":  0
+                },
+    "source":  "ORCHESTRATOR",
+    "status":  "FAIL",
+    "eventHistory":  [
+                         {
+                             "source":  "ORCHESTRATOR",
+                             "status":  "SUCCESS",
+                             "message":  "Saga started",
+                             "createdAt":  "2026-12-14T20:44:23.508"
+                         },
+                         {
+                             "source":  "PRODUCT_VALIDATION_SERVICE",
+                             "status":  "ROLLBACK_PENDING",
+                             "message":  "Fail to validate products:Product does not exists in database!",
+                             "createdAt":  "2026-12-14T20:44:23.568"
+                         },
+                         {
+                             "source":  "PRODUCT_VALIDATION_SERVICE",
+                             "status":  "FAIL",
+                             "message":  "Rollback executed on product validation!",
+                             "createdAt":  "2026-12-14T20:44:23.687"
+                         },
+                         {
+                             "source":  "ORCHESTRATOR",
+                             "status":  "FAIL",
+                             "message":  "Saga finished with errors",
+                             "createdAt":  "2026-12-14T20:44:23.719"
+                         }
+                     ],
+    "createdAt":  "2026-12-14T20:44:23.733"
+}

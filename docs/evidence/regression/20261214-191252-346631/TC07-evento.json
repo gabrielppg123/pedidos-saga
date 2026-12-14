@@ -1,0 +1,42 @@
+{
+  "id": "6b2069f262b53d37b74f6490",
+  "transactionId": "1797286386897_2c69b8a3-3473-4d44-aba7-b29b7d455ae6",
+  "orderId": "6b2069f262b53d37b74f648f",
+  "payload": {
+    "id": "6b2069f262b53d37b74f648f",
+    "products": [],
+    "createdAt": "2026-12-14T22:13:06.897",
+    "transactionalId": "1797286386897_2c69b8a3-3473-4d44-aba7-b29b7d455ae6",
+    "totalAmount": null,
+    "totalItems": 0
+  },
+  "source": "ORCHESTRATOR",
+  "status": "FAIL",
+  "eventHistory": [
+    {
+      "source": "ORCHESTRATOR",
+      "status": "SUCCESS",
+      "message": "Saga started",
+      "createdAt": "2026-12-14T22:13:06.924"
+    },
+    {
+      "source": "PRODUCT_VALIDATION_SERVICE",
+      "status": "ROLLBACK_PENDING",
+      "message": "Fail to validate products:Product list is empty!",
+      "createdAt": "2026-12-14T22:13:06.945"
+    },
+    {
+      "source": "PRODUCT_VALIDATION_SERVICE",
+      "status": "FAIL",
+      "message": "Rollback executed on product validation!",
+      "createdAt": "2026-12-14T22:13:06.987"
+    },
+    {
+      "source": "ORCHESTRATOR",
+      "status": "FAIL",
+      "message": "Saga finished with errors",
+      "createdAt": "2026-12-14T22:13:07.02"
+    }
+  ],
+  "createdAt": "2026-12-14T22:13:07.037"
+}

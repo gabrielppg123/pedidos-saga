@@ -1,0 +1,23 @@
+{
+  "id": "6b2069ed62b53d37b74f6485",
+  "products": [
+    {
+      "product": {
+        "code": "MUSIC",
+        "unitValue": 50
+      },
+      "quantity": 1
+    },
+    {
+      "product": {
+        "code": "COMIC_BOOKS",
+        "unitValue": 30
+      },
+      "quantity": 1
+    }
+  ],
+  "createdAt": "2026-12-14T22:13:01.044326763",
+  "transactionalId": "1797286381044_337668b8-5060-4d91-8e74-d55ca824c4b9",
+  "totalAmount": null,
+  "totalItems": 0
+}

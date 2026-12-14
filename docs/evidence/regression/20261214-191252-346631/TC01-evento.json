@@ -1,0 +1,56 @@
+{
+  "id": "6b2069e562b53d37b74f6484",
+  "transactionId": "1797286373269_d482dde1-76cd-41b2-8bbd-481daf31c151",
+  "orderId": "6b2069e562b53d37b74f6483",
+  "payload": {
+    "id": "6b2069e562b53d37b74f6483",
+    "products": [
+      {
+        "product": {
+          "code": "MUSIC",
+          "unitValue": 50
+        },
+        "quantity": 1
+      }
+    ],
+    "createdAt": "2026-12-14T22:12:53.269",
+    "transactionalId": "1797286373269_d482dde1-76cd-41b2-8bbd-481daf31c151",
+    "totalAmount": 50,
+    "totalItems": 1
+  },
+  "source": "ORCHESTRATOR",
+  "status": "SUCCESS",
+  "eventHistory": [
+    {
+      "source": "ORCHESTRATOR",
+      "status": "SUCCESS",
+      "message": "Saga started",
+      "createdAt": "2026-12-14T22:12:53.922"
+    },
+    {
+      "source": "PRODUCT_VALIDATION_SERVICE",
+      "status": "SUCCESS",
+      "message": "Products are validated successfuly!",
+      "createdAt": "2026-12-14T22:12:55.031"
+    },
+    {
+      "source": "PAYMENT_SERVICE",
+      "status": "SUCCESS",
+      "message": "Payment realized successfully!",
+      "createdAt": "2026-12-14T22:12:56.546"
+    },
+    {
+      "source": "INVENTORY_SERVICE",
+      "status": "SUCCESS",
+      "message": "Inventory updated successfully!",
+      "createdAt": "2026-12-14T22:12:58.787"
+    },
+    {
+      "source": "ORCHESTRATOR",
+      "status": "SUCCESS",
+      "message": "Saga finished successfully",
+      "createdAt": "2026-12-14T22:12:59.125"
+    }
+  ],
+  "createdAt": "2026-12-14T22:12:59.41"
+}

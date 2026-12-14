@@ -1,0 +1,56 @@
+﻿{
+    "id":  "6b2054208cfb0909d7bbdb91",
+    "transactionId":  "1797280799870_7041851c-0f47-4357-966c-b160bcf50434",
+    "orderId":  "6b2054208cfb0909d7bbdb90",
+    "payload":  {
+                    "id":  "6b2054208cfb0909d7bbdb90",
+                    "products":  [
+                                     {
+                                         "product":  {
+                                                         "code":  "MUSIC",
+                                                         "unitValue":  50
+                                                     },
+                                         "quantity":  1
+                                     }
+                                 ],
+                    "createdAt":  "2026-12-14T20:39:59.87",
+                    "transactionalId":  "1797280799870_7041851c-0f47-4357-966c-b160bcf50434",
+                    "totalAmount":  50,
+                    "totalItems":  1
+                },
+    "source":  "ORCHESTRATOR",
+    "status":  "SUCCESS",
+    "eventHistory":  [
+                         {
+                             "source":  "ORCHESTRATOR",
+                             "status":  "SUCCESS",
+                             "message":  "Saga started",
+                             "createdAt":  "2026-12-14T20:40:01.342"
+                         },
+                         {
+                             "source":  "PRODUCT_VALIDATION_SERVICE",
+                             "status":  "SUCCESS",
+                             "message":  "Products are validated successfuly!",
+                             "createdAt":  "2026-12-14T20:40:04.615"
+                         },
+                         {
+                             "source":  "PAYMENT_SERVICE",
+                             "status":  "SUCCESS",
+                             "message":  "Payment realized successfully!",
+                             "createdAt":  "2026-12-14T20:40:08.966"
+                         },
+                         {
+                             "source":  "INVENTORY_SERVICE",
+                             "status":  "SUCCESS",
+                             "message":  "Inventory updated successfully!",
+                             "createdAt":  "2026-12-14T20:40:10.883"
+                         },
+                         {
+                             "source":  "ORCHESTRATOR",
+                             "status":  "SUCCESS",
+                             "message":  "Saga finished successfully",
+                             "createdAt":  "2026-12-14T20:40:11.132"
+                         }
+                     ],
+    "createdAt":  "2026-12-14T20:40:11.325"
+}

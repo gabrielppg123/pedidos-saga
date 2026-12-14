@@ -1,0 +1,98 @@
+[
+    {
+        "partitionID": 0,
+        "offset": 8,
+        "timestamp": 1797281817313,
+        "compression": "uncompressed",
+        "isTransactional": false,
+        "headers": [],
+        "key": {
+            "payload": "",
+            "encoding": "null",
+            "isPayloadNull": true,
+            "schemaId": 0,
+            "size": 0
+        },
+        "value": {
+            "payload": {
+                "id": "6b2058188cfb0909d7bbdb9b",
+                "transactionId": "1797281816797_906908ae-4a58-4f2e-8ede-fab3c2e92078",
+                "orderId": "6b2058188cfb0909d7bbdb9a",
+                "payload": {
+                    "id": "6b2058188cfb0909d7bbdb9a",
+                    "products": [
+                        {
+                            "product": {
+                                "code": "MUSIC",
+                                "unitValue": 50
+                            },
+                            "quantity": 1
+                        },
+                        {
+                            "product": {
+                                "code": "COMIC_BOOKS",
+                                "unitValue": 30
+                            },
+                            "quantity": 100
+                        }
+                    ],
+                    "createdAt": "2026-12-14T20:56:56.796989257",
+                    "transactionalId": "1797281816797_906908ae-4a58-4f2e-8ede-fab3c2e92078",
+                    "totalAmount": 3050,
+                    "totalItems": 101
+                },
+                "source": "PRODUCT_VALIDATION_SERVICE",
+                "status": "FAIL",
+                "eventHistory": [
+                    {
+                        "source": "ORCHESTRATOR",
+                        "status": "SUCCESS",
+                        "message": "Saga started",
+                        "createdAt": "2026-12-14T20:56:56.840285248"
+                    },
+                    {
+                        "source": "PRODUCT_VALIDATION_SERVICE",
+                        "status": "SUCCESS",
+                        "message": "Products are validated successfuly!",
+                        "createdAt": "2026-12-14T20:56:56.884987305"
+                    },
+                    {
+                        "source": "PAYMENT_SERVICE",
+                        "status": "SUCCESS",
+                        "message": "Payment realized successfully!",
+                        "createdAt": "2026-12-14T20:56:56.956416404"
+                    },
+                    {
+                        "source": "INVENTORY_SERVICE",
+                        "status": "ROLLBACK_PENDING",
+                        "message": "Fail to update inventory:Product is out of stock!",
+                        "createdAt": "2026-12-14T20:56:57.075899555"
+                    },
+                    {
+                        "source": "INVENTORY_SERVICE",
+                        "status": "FAIL",
+                        "message": "Rollback executed for inventory!",
+                        "createdAt": "2026-12-14T20:56:57.144518124"
+                    },
+                    {
+                        "source": "PAYMENT_SERVICE",
+                        "status": "FAIL",
+                        "message": "Rollback executed for payment!",
+                        "createdAt": "2026-12-14T20:56:57.197280528"
+                    },
+                    {
+                        "source": "PRODUCT_VALIDATION_SERVICE",
+                        "status": "FAIL",
+                        "message": "Rollback executed on product validation!",
+                        "createdAt": "2026-12-14T20:56:57.287680759"
+                    }
+                ],
+                "createdAt": "2026-12-14T20:56:56.804514142"
+            },
+            "encoding": "json",
+            "isPayloadNull": false,
+            "schemaId": 0,
+            "size": 1573
+        }
+    }
+]
